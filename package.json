@@ -1,7 +1,7 @@
 {
   "name": "mcp-server-node-starter",
   "version": "1.0.0",
-  "description": "A production-ready starter template for building MCP (Model Context Protocol) servers with Node.js, TypeScript, and Express",
+  "description": "A starter template for building MCP (Model Context Protocol) servers with Node.js, TypeScript, and Express",
   "type": "module",
   "main": "dist/server/index.js",
   "scripts": {
@@ -32,12 +32,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/mcp-server-node-starter"
+    "url": "https://github.com/charlesgobina/mcp-server-node-starter"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/mcp-server-node-starter/issues"
+    "url": "https://github.com/charlesgobina/mcp-server-node-starter/issues"
   },
-  "homepage": "https://github.com/yourusername/mcp-server-node-starter#readme",
+  "homepage": "https://github.com/charlesgobina/mcp-server-node-starter#readme",
   "devDependencies": {
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.3",

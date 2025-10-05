@@ -1,6 +1,6 @@
 # MCP Server Node Starter
 
-A production-ready starter template for building MCP (Model Context Protocol) servers with Node.js, TypeScript, and Express. Features Streamable HTTP transport, web search capabilities, and AI-powered tool interactions.
+A starter template for building MCP (Model Context Protocol) servers with Node.js, TypeScript, and Express. Features Streamable HTTP transport, web search capabilities (single tool available), and AI-powered tool interactions (for demo purposes).
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue.svg)](https://www.typescriptlang.org/)
@@ -20,7 +20,7 @@ A production-ready starter template for building MCP (Model Context Protocol) se
 ### 1. Clone and Install
 
 ```bash
-git clone https://github.com/yourusername/mcp-server-node-starter.git
+git clone git@github.com:charlesgobina/mcp-server-node-starter.git
 cd mcp-server-node-starter
 npm install
 ```
